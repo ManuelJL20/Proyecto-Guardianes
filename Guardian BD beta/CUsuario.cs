@@ -48,10 +48,10 @@ namespace Guardian_BD_beta
                         {
                             if ( (nom.Text == dgv.Rows[v].Cells[0].Value.ToString() && con.Text == dgv.Rows[v].Cells[1].Value.ToString()) || nom.Text == dgv.Rows[v].Cells[0].Value.ToString()|| con.Text == dgv.Rows[v].Cells[1].Value.ToString())
                             {
+                               
                                 resp = false;
-                                MessageBox.Show("El nombre de usuario y/o contraseña ya están en uso", "Alerta", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
-                                Error.SetError(nom, "Nombre de Usuario no válido");
-                                Error.SetError(con, "Contraseña no válida");
+                                MessageBox.Show("El nombre de usuario ya está en uso.", "Alerta", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
+                                Error.SetError(nom, "Usuario duplicado");
 
                             }
                             else
